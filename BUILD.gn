@@ -4,6 +4,12 @@ config("freetype_config") {
   ]
 }
 
+group("freetype2") {
+  deps = [
+    ":freetype",
+  ]
+}
+
 source_set("freetype") {
   sources = [
     # The following files are not sorted alphabetically, but in the

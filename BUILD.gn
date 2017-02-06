@@ -4,6 +4,14 @@ config("freetype_config") {
   ]
 }
 
+config("freetype2_fuchsia_warnings") {
+  cflags_c = []
+  if (is_clang) {
+    #Add any warning that need to be suppressed to build with clang for fuchsia here
+    cflags_c += [ "-Wno-parentheses-equality", "-Wno-self-assign" ]
+  }
+}
+
 #TODO(mikejurka): Remove once we've migrated to the freetype2 target everywhere
 group("freetype") {
   public_deps = [
@@ -57,6 +65,10 @@ source_set("freetype2") {
   ]
 
   public_configs = [ ":freetype_config" ]
+  #Some warnings causing build fail because -Werror is set by fuchsia parent BUILD.gn
+  if (target_os == "fuchsia") {
+    configs += [":freetype2_fuchsia_warnings"]
+  }
 
   deps = [
     "//third_party/libpng",

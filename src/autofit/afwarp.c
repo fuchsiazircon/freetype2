@@ -23,9 +23,9 @@
    *  shifting value, various parameter combinations are tried and scored.
    */
 
-#include "afwarp.h"
-
 #ifdef AF_CONFIG_OPTION_USE_WARPER
+
+#include "afwarp.h"
 
   /*************************************************************************/
   /*                                                                       */

@@ -3,6 +3,7 @@ URL: https://www.freetype.org/
 License: FTL
 License File: docs/FTL.TXT
 Upstream Git: https://git.savannah.gnu.org/git/freetype/freetype2.git
+Version: 2.9.1
 Description:
 
 FreeType is a freely available software library to render fonts.

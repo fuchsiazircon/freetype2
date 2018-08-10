@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "53b121b5_af1bf357",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 5275
+      },
+      "writtenOn": "2018-08-10T01:28:28Z",
+      "side": 1,
+      "message": "There\u0027s no need for this.  You can just use \u003d rather than +\u003d inside the if statement.",
+      "revId": "3515a77bb83002b69a2957efdbcb764de4de07da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}

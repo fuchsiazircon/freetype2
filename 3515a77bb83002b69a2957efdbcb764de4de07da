@@ -16,6 +16,24 @@
       "revId": "3515a77bb83002b69a2957efdbcb764de4de07da",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1231e5e9_0af60933",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 5161
+      },
+      "writtenOn": "2018-08-10T16:38:11Z",
+      "side": 1,
+      "message": "Without it I get this error:\n\nERROR at //third_party/freetype2/BUILD.gn:35:5: Undefined identifier.\n    cflags +\u003d [\n    ^-----\nSee //third_party/skia/BUILD.gn:747:5: which caused the file to be included.\n    \"//third_party/freetype2\",\n    ^------------------------",
+      "parentUuid": "53b121b5_af1bf357",
+      "revId": "3515a77bb83002b69a2957efdbcb764de4de07da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }

@@ -34,6 +34,24 @@
       "revId": "3515a77bb83002b69a2957efdbcb764de4de07da",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "de278b30_43bb97ca",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 5275
+      },
+      "writtenOn": "2018-08-10T21:12:43Z",
+      "side": 1,
+      "message": "That\u0027s why you need to replace the +\u003d with \u003d as mentioned above.  Anyway, what you\u0027ve got here is also fine.",
+      "parentUuid": "1231e5e9_0af60933",
+      "revId": "3515a77bb83002b69a2957efdbcb764de4de07da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }

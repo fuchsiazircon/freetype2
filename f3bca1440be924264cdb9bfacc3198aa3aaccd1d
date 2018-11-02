@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "324254f2_15ab0910",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 29441
+      },
+      "writtenOn": "2018-11-02T18:32:31Z",
+      "side": 1,
+      "message": "Don\u0027t think this one is very big, but it might also be able to be removed now?",
+      "range": {
+        "startLine": 64,
+        "startChar": 4,
+        "endLine": 64,
+        "endChar": 25
+      },
+      "revId": "f3bca1440be924264cdb9bfacc3198aa3aaccd1d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7ac02fd7_26e40362",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 29441
+      },
+      "writtenOn": "2018-11-02T18:32:31Z",
+      "side": 1,
+      "message": "Can this also be removed since you\u0027re not using the module which uses it?",
+      "range": {
+        "startLine": 71,
+        "startChar": 4,
+        "endLine": 71,
+        "endChar": 26
+      },
+      "revId": "f3bca1440be924264cdb9bfacc3198aa3aaccd1d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}

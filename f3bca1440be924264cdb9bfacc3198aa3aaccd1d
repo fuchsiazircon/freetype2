@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "f3e9efad_06ac15ec",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 9135
+      },
+      "writtenOn": "2018-11-02T19:00:06Z",
+      "side": 1,
+      "message": "I get link errors if I remove that one: FT_Get_PS_Font_Info is undefined without it.",
+      "parentUuid": "324254f2_15ab0910",
+      "range": {
+        "startLine": 64,
+        "startChar": 4,
+        "endLine": 64,
+        "endChar": 25
+      },
+      "revId": "f3bca1440be924264cdb9bfacc3198aa3aaccd1d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7ac02fd7_26e40362",
         "filename": "BUILD.gn",
         "patchSetId": 2
@@ -45,6 +69,30 @@
       "revId": "f3bca1440be924264cdb9bfacc3198aa3aaccd1d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d69d164a_2ae250e9",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 9135
+      },
+      "writtenOn": "2018-11-02T19:00:06Z",
+      "side": 1,
+      "message": "Removed. Binary size is still the same, it probably got LTO`ed out because it was unused.",
+      "parentUuid": "7ac02fd7_26e40362",
+      "range": {
+        "startLine": 71,
+        "startChar": 4,
+        "endLine": 71,
+        "endChar": 26
+      },
+      "revId": "f3bca1440be924264cdb9bfacc3198aa3aaccd1d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }

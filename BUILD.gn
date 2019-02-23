@@ -109,3 +109,16 @@ target(library_type, "freetype2") {
     "//third_party/zlib",
   ]
 }
+
+copy("copy_freetype2_to_freetype") {
+  deps = [
+    ":freetype2",
+  ]
+  prefix = get_label_info(":freetype2($shlib_toolchain)", "root_out_dir")
+  sources = [
+    "${prefix}/libfreetype2.so",
+  ]
+  outputs = [
+    "${prefix}/libfreetype.so",
+  ]
+}

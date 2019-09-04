@@ -48,6 +48,9 @@ if (shared_lib) {
   library_type = "source_set"
 }
 
+# TODO(36015): libpng currently can't be linked in the host toolchain.
+use_libpng = shared_lib
+
 target(library_type, "freetype2") {
   sources = [
     "src/autofit/autofit.c",
@@ -62,9 +65,9 @@ target(library_type, "freetype2") {
     "src/base/ftlcdfil.c",
     "src/base/ftmm.c",
     "src/base/ftstroke.c",
+    "src/base/ftsynth.c",
     "src/base/ftsystem.c",
     "src/base/fttype1.c",
-    "src/base/ftsynth.c",
     "src/gzip/ftgzip.c",
     "src/lzw/ftlzw.c",
     "src/psaux/psaux.c",
@@ -102,10 +105,17 @@ target(library_type, "freetype2") {
     ]
   }
 
+  if (use_libpng) {
+    defines += [ "FT_CONFIG_OPTION_USE_PNG" ]
+  }
+
   public_configs = [ ":freetype_config" ]
 
   deps = [
-    "//third_party/libpng",
     "//third_party/zlib",
   ]
+
+  if (use_libpng) {
+    deps += [ "//third_party/libpng" ]
+  }
 }

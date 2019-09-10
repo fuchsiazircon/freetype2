@@ -83,8 +83,6 @@ target(default_library_type, "freetype2") {
     # Long directory name to avoid accidentally using wrong headers.
     "FT_CONFIG_MODULES_H=<freetype-fuchsia-config/ftmodule.h>",
     "FT_CONFIG_OPTIONS_H=<freetype-fuchsia-config/ftoption.h>",
-    # Reduce visibility of symbols.
-    "FT_EXPORT(x)=x",
   ]
 
   if (default_library_type == "shared_library") {
@@ -93,6 +91,9 @@ target(default_library_type, "freetype2") {
       "FT_EXPORT_DEF(x)=extern __attribute__(( visibility( \"default\" ) )) x",
       "FT_EXPORT_VAR(x)=extern __attribute__(( visibility( \"default\" ) )) x",
     ]
+  } else {
+    # Reduce visibility of symbols.
+    defines += [ "FT_EXPORT(x)=x" ]
   }
 
   public_configs = [ ":freetype_config" ]

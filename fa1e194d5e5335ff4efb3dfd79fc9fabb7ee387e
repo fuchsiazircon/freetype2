@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bff89f92_ef70e74f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 10421
+      },
+      "writtenOn": "2019-09-10T02:46:21Z",
+      "side": 1,
+      "message": "It\u0027s not clear what was the effect of this issue. Best to clarify in the CL description or add a link to a bug.",
+      "range": {
+        "startLine": 7,
+        "startChar": 11,
+        "endLine": 7,
+        "endChar": 48
+      },
+      "revId": "fa1e194d5e5335ff4efb3dfd79fc9fabb7ee387e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}

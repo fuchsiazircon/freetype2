@@ -16,6 +16,24 @@
       "revId": "2a4c8437f9a52c6d469548d9e4339eb91aba2be4",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cd4ffa88_98b50072",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 25261
+      },
+      "writtenOn": "2020-02-25T21:54:04Z",
+      "side": 1,
+      "message": "Woops. My process is normally copy and paste the description but forgot to change the text when copying from the previous one. I\u0027m not sure if I can change the commit message now that it\u0027s merged though.\n\nFor anyone reading this, \"It seems that audio_consumer_connection_closed_ was never initialized, so default init it to false.\" shouldn\u0027t be in the description and refers to a different patch.",
+      "parentUuid": "06859ed4_550e53da",
+      "revId": "2a4c8437f9a52c6d469548d9e4339eb91aba2be4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }

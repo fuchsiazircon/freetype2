@@ -27,9 +27,7 @@
 # OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 config("freetype_config") {
-  include_dirs = [
-    "include",
-  ]
+  include_dirs = [ "include" ]
 
   cflags = []
 
@@ -45,25 +43,29 @@ config("freetype_config_for_rust_host") {
   # Without `-fPIC`, we get the error:
   # > ld.lld: error: can't create dynamic relocation R_X86_64_64 against local symbol in readonly
   # > segment
-  cflags = ["-fPIC"]
+  cflags = [ "-fPIC" ]
 }
 
 #TODO(mikejurka): Remove once we've migrated to the freetype2 target everywhere
 group("freetype") {
-  public_deps = [
-    ":freetype2",
-  ]
+  public_deps = [ ":freetype2" ]
 }
 
 template("freetype_library") {
   target(invoker.library_type, target_name) {
-    forward_variables_from(invoker, "*")
+    forward_variables_from(invoker, "*", [ "configs" ])
+    if (!defined(configs)) {
+      configs = []
+    }
+    if (defined(invoker.configs)) {
+      configs += invoker.configs
+    }
 
     if (!defined(rust_host)) {
       rust_host = false
     }
 
-    shared_lib = (library_type == "shared_library")
+    shared_lib = library_type == "shared_library"
 
     sources = [
       "src/autofit/autofit.c",
@@ -77,9 +79,9 @@ template("freetype_library") {
       "src/base/ftinit.c",
       "src/base/ftmm.c",
       "src/base/ftstroke.c",
+      "src/base/ftsynth.c",
       "src/base/ftsystem.c",
       "src/base/fttype1.c",
-      "src/base/ftsynth.c",
       "src/gzip/ftgzip.c",
       "src/lzw/ftlzw.c",
       "src/psaux/psaux.c",
@@ -89,8 +91,8 @@ template("freetype_library") {
       "src/smooth/smooth.c",
 
       # Font Drivers. Drivers need to be enabled in ftmodule.h explicitly.
-      "src/cff/cff.c",           # OpenType, (.cff, .cef)
-      "src/truetype/truetype.c", # TrueType
+      "src/cff/cff.c",  # OpenType, (.cff, .cef)
+      "src/truetype/truetype.c",  # TrueType
     ]
 
     # TODO(46923): UBSan has found an instance of undefined behavior in this target.
@@ -124,15 +126,15 @@ template("freetype_library") {
     public_configs = [ ":freetype_config" ]
 
     if (rust_host) {
-      public_configs += [":freetype_config_for_rust_host"]
+      public_configs += [ ":freetype_config_for_rust_host" ]
     }
 
     if (rust_host) {
-      deps = ["//third_party/zlib:zlib_for_rust_host"]
+      deps = [ "//third_party/zlib:zlib_for_rust_host" ]
     } else {
       deps = [
         "//third_party/libpng",
-        "//third_party/zlib"
+        "//third_party/zlib",
       ]
     }
   }
@@ -145,10 +147,12 @@ freetype_library("freetype2") {
   } else {
     library_type = "shared_library"
   }
+  configs = [ "//build/config:Wno-conversion" ]
 }
 
 # TODO(36315): Remove workaround for Rust host_toolchain
 freetype_library("freetype2_for_rust_host") {
   library_type = "static_library"
   rust_host = true
+  configs = [ "//build/config:Wno-conversion" ]
 }

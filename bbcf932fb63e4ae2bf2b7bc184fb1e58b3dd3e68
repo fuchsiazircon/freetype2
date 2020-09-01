@@ -22,6 +22,23 @@
       "revId": "bbcf932fb63e4ae2bf2b7bc184fb1e58b3dd3e68",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8cee0e49_322382e6",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2020-09-01T17:23:02Z",
+      "side": 1,
+      "message": "I\u0027d move the config here just below the UBSan in the same configs +\u003d block.",
+      "revId": "bbcf932fb63e4ae2bf2b7bc184fb1e58b3dd3e68",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }

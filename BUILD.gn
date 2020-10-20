@@ -35,6 +35,7 @@ config("freetype_config") {
       "-Wno-conversion",
       "-Wno-unused-function",
       "-Wno-unused-variable",
+      "-Wno-macro-redefined",
     ]
   }
 }
@@ -63,6 +64,7 @@ template("freetype_library") {
       "src/base/ftbbox.c",
       "src/base/ftbdf.c",
       "src/base/ftbitmap.c",
+      "src/base/ftdebug.c",
       "src/base/ftfstype.c",
       "src/base/ftgasp.c",
       "src/base/ftglyph.c",

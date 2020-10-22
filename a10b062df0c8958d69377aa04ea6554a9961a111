@@ -16,6 +16,23 @@
       "message": "Not sure if you need PDFs or not, but note that even Chromium keeps type1 support around for PDFium. ( https://source.chromium.org/chromium/chromium/src/+/master:third_party/freetype/include/freetype-custom/freetype/config/ftmodule.h ). Type1 fonts tend to still be fairly commonly found in PDFs.",
       "revId": "a10b062df0c8958d69377aa04ea6554a9961a111",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c04e0830_259798a1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29441
+      },
+      "writtenOn": "2020-10-22T19:05:57Z",
+      "side": 1,
+      "message": "Also, as a note since this FreeType related, you should probably update your FreeType to 2.10.4 (I think it\u0027s currently more or less 2.9.1?). There are some recent important security fixes.",
+      "revId": "a10b062df0c8958d69377aa04ea6554a9961a111",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

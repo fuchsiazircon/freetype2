@@ -16,6 +16,23 @@
       "message": "Hoping you can approve this change? I\u0027m not sure who to go to for //third_party changes.",
       "revId": "fb6338eec5dcf3b8f97b43a822b7410d740edaa3",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "22164b5e_8420382e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2020-12-14T22:12:13Z",
+      "side": 1,
+      "message": "👍🙏",
+      "revId": "fb6338eec5dcf3b8f97b43a822b7410d740edaa3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

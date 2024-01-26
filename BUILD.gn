@@ -50,7 +50,12 @@ config("freetype_config_for_rust_host") {
   # Without `-fPIC`, we get the error:
   # > ld.lld: error: can't create dynamic relocation R_X86_64_64 against local symbol in readonly
   # > segment
-  cflags = [ "-fPIC" ]
+  cflags = [
+    "-fPIC",
+
+    # TODO(https://fxbug.dev/321109569): Remove once the build issue in freetype2's copy of zlib is resolved.
+    "-fno-define-target-os-macros",
+  ]
 }
 
 #TODO(mikejurka): Remove once we've migrated to the freetype2 target everywhere

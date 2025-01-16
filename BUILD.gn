@@ -27,7 +27,10 @@
 # OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 config("freetype_config") {
-  include_dirs = [ "include" ]
+  include_dirs = [
+    "dist/include",
+    "fuchsia/include",
+  ]
   cflags = [ "-Wno-macro-redefined" ]
 
   # TODO(fxbug.dev/42078767): freetype2 has a lot of instances of this type of
@@ -70,32 +73,32 @@ template("freetype_library") {
     }
     shared_lib = library_type == "shared_library"
     sources = [
-      "src/autofit/autofit.c",
-      "src/base/ftbase.c",
-      "src/base/ftbbox.c",
-      "src/base/ftbdf.c",
-      "src/base/ftbitmap.c",
-      "src/base/ftdebug.c",
-      "src/base/ftfstype.c",
-      "src/base/ftgasp.c",
-      "src/base/ftglyph.c",
-      "src/base/ftinit.c",
-      "src/base/ftmm.c",
-      "src/base/ftstroke.c",
-      "src/base/ftsynth.c",
-      "src/base/ftsystem.c",
-      "src/base/fttype1.c",
-      "src/gzip/ftgzip.c",
-      "src/lzw/ftlzw.c",
-      "src/psaux/psaux.c",
-      "src/pshinter/pshinter.c",
-      "src/psnames/psnames.c",
-      "src/sfnt/sfnt.c",
-      "src/smooth/smooth.c",
+      "dist/src/autofit/autofit.c",
+      "dist/src/base/ftbase.c",
+      "dist/src/base/ftbbox.c",
+      "dist/src/base/ftbdf.c",
+      "dist/src/base/ftbitmap.c",
+      "dist/src/base/ftdebug.c",
+      "dist/src/base/ftfstype.c",
+      "dist/src/base/ftgasp.c",
+      "dist/src/base/ftglyph.c",
+      "dist/src/base/ftinit.c",
+      "dist/src/base/ftmm.c",
+      "dist/src/base/ftstroke.c",
+      "dist/src/base/ftsynth.c",
+      "dist/src/base/ftsystem.c",
+      "dist/src/base/fttype1.c",
+      "dist/src/gzip/ftgzip.c",
+      "dist/src/lzw/ftlzw.c",
+      "dist/src/psaux/psaux.c",
+      "dist/src/pshinter/pshinter.c",
+      "dist/src/psnames/psnames.c",
+      "dist/src/sfnt/sfnt.c",
+      "dist/src/smooth/smooth.c",
 
       # Font Drivers. Drivers need to be enabled in ftmodule.h explicitly.
-      "src/cff/cff.c",  # OpenType, (.cff, .cef)
-      "src/truetype/truetype.c",  # TrueType
+      "dist/src/cff/cff.c",  # OpenType, (.cff, .cef)
+      "dist/src/truetype/truetype.c",  # TrueType
     ]
     defines = [
       "FT2_BUILD_LIBRARY",

@@ -28,19 +28,13 @@
 
 config("freetype_config") {
   include_dirs = [ "include" ]
-  cflags = [ "-Wno-macro-redefined" ]
-
-  # TODO(fxbug.dev/42078767): freetype2 has a lot of instances of this type of
-  # UB. We should come back and fix these. Disabling this check here though
-  # doesn't change anything since it wasn't until recently that this check was
-  # extended to cover C, so these bugs were already here.
-  cflags_c = [ "-fno-sanitize=function" ]
 }
 
 config("freetype_warnings") {
   cflags = [
     "-Wno-conversion",
     "-Wno-implicit-fallthrough",
+    "-Wno-macro-redefined",
     "-Wno-unused-function",
     "-Wno-unused-variable",
   ]

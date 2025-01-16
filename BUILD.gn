@@ -55,10 +55,6 @@ config("freetype_config_for_rust_host") {
   ]
 }
 
-#TODO(mikejurka): Remove once we've migrated to the freetype2 target everywhere
-group("freetype") {
-  public_deps = [ ":freetype2" ]
-}
 template("freetype_library") {
   target(invoker.library_type, target_name) {
     forward_variables_from(invoker, "*")

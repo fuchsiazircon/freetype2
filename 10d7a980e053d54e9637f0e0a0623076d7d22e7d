@@ -88,6 +88,24 @@
       "parentUuid": "55ebe579_413f3945",
       "revId": "10d7a980e053d54e9637f0e0a0623076d7d22e7d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "12c61f1a_49b20bcd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37003
+      },
+      "writtenOn": "2025-02-05T19:50:42Z",
+      "side": 1,
+      "message": "\"\"\"\ncheck-licenses: failed to analyze the given directory: All projects should include relevant license information, and a README.fuchsia file pointing to the file.\nThe following projects were found without any license information:\n\n-\u003e third_party/freetype2 (README.fuchsia file: third_party/freetype2/README.fuchsia)\n\nPlease add a LICENSE file to the above projects, and point to them in the associated README.fuchsia file.\n\"\"\"",
+      "parentUuid": "7d431390_7bf3feab",
+      "revId": "10d7a980e053d54e9637f0e0a0623076d7d22e7d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

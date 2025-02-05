@@ -124,6 +124,24 @@
       "parentUuid": "d0f09968_92e37052",
       "revId": "ffecc1c3b5d2e9dc4a0e32c2c4d811fa90b549c6",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9daebc67_90754e21",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37003
+      },
+      "writtenOn": "2025-02-05T23:41:06Z",
+      "side": 1,
+      "message": "I meant: https://fxrev.dev/c/third_party/freetype2/+/1189233/3/dist/src/gzip/crc32.h",
+      "parentUuid": "70b3cbc1_8b7c088b",
+      "revId": "ffecc1c3b5d2e9dc4a0e32c2c4d811fa90b549c6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

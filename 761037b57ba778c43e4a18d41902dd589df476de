@@ -34,6 +34,24 @@
       "parentUuid": "5d9361cc_a9806091",
       "revId": "761037b57ba778c43e4a18d41902dd589df476de",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0d87b949_0ed1d09d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 55644
+      },
+      "writtenOn": "2025-02-05T20:09:52Z",
+      "side": 1,
+      "message": "It seeems like you already added reviewers in https:://fxrev.dev/c/third_party/freetype2/+/1189233/2, and I LGTM the other parent commits.",
+      "parentUuid": "c13d9178_e5083d7f",
+      "revId": "761037b57ba778c43e4a18d41902dd589df476de",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

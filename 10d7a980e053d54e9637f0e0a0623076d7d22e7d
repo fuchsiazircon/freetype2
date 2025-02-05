@@ -70,6 +70,24 @@
       "parentUuid": "37630232_016006e8",
       "revId": "10d7a980e053d54e9637f0e0a0623076d7d22e7d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7d431390_7bf3feab",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37003
+      },
+      "writtenOn": "2025-02-05T19:30:41Z",
+      "side": 1,
+      "message": "I don\u0027t seem to be allowed to CQ+1 this change. :(\nOn the upside, the integration patch is now running.",
+      "parentUuid": "55ebe579_413f3945",
+      "revId": "10d7a980e053d54e9637f0e0a0623076d7d22e7d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

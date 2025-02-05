@@ -88,6 +88,24 @@
       "parentUuid": "9c6704fb_61883637",
       "revId": "ffecc1c3b5d2e9dc4a0e32c2c4d811fa90b549c6",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d0f09968_92e37052",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 30935
+      },
+      "writtenOn": "2025-02-05T23:03:48Z",
+      "side": 1,
+      "message": "It won\u0027t work. Notice that chromium doesn\u0027t have a BUILD.gn in there.\n\nThe reason is that the build system is set up totally differently (and better, for sure). The BUILD.gn is here: https://source.chromium.org/chromium/chromium/src/+/main:third_party/freetype/BUILD.gn. In other words it\u0027s a different repo. Making that change here in fuchsia would be great, but it will require a new repo to track upstream and a 3-step migration.\n\nIt\u0027s certainly beyond what I can do from the outside.",
+      "parentUuid": "a1558024_470c56bf",
+      "revId": "ffecc1c3b5d2e9dc4a0e32c2c4d811fa90b549c6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

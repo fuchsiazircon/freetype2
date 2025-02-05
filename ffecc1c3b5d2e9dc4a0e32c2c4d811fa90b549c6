@@ -70,6 +70,24 @@
       "parentUuid": "ac195ab2_906e13a9",
       "revId": "ffecc1c3b5d2e9dc4a0e32c2c4d811fa90b549c6",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a1558024_470c56bf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37003
+      },
+      "writtenOn": "2025-02-05T23:00:21Z",
+      "side": 1,
+      "message": "Please stand by before spending more time on this. There might be a better way. I realized that https://chromium.googlesource.com/chromium/src/third_party/freetype2 is tracking upstream. If I could fast forward Fuchsia\u0027s copy from there, we could fix this faster.",
+      "parentUuid": "9c6704fb_61883637",
+      "revId": "ffecc1c3b5d2e9dc4a0e32c2c4d811fa90b549c6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

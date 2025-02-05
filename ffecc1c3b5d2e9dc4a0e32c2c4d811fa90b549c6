@@ -142,6 +142,24 @@
       "parentUuid": "70b3cbc1_8b7c088b",
       "revId": "ffecc1c3b5d2e9dc4a0e32c2c4d811fa90b549c6",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "092f453b_c037f484",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 30935
+      },
+      "writtenOn": "2025-02-05T23:50:19Z",
+      "side": 1,
+      "message": "Sure, if you want to take that approach - fine by me. Note that:\n- This repo doesn\u0027t have *any* of the upstream\u0027s git history.\n- This import was done from a release tarball, not git.\n\nLet me know if I can help!",
+      "parentUuid": "9daebc67_90754e21",
+      "revId": "ffecc1c3b5d2e9dc4a0e32c2c4d811fa90b549c6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

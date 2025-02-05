@@ -52,6 +52,24 @@
       "parentUuid": "3ad87809_780a8bc3",
       "revId": "10d7a980e053d54e9637f0e0a0623076d7d22e7d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "55ebe579_413f3945",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 30935
+      },
+      "writtenOn": "2025-02-05T19:24:49Z",
+      "side": 1,
+      "message": "If you are able to vote CQ+1 on this CL, then there\u0027s no need. But I believe these third party repos just don\u0027t have CQ set up at all, which is why integration CLs are the only way to do it. 😞",
+      "parentUuid": "37630232_016006e8",
+      "revId": "10d7a980e053d54e9637f0e0a0623076d7d22e7d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

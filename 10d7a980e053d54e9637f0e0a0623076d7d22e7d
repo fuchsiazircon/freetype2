@@ -16,6 +16,24 @@
       "message": "Adding src/fonts/OWNERS -\u003e src/intl/OWNERS -\u003e { @fmil@google.com, @neelsa@google.com, @quiche@google.com }\n\nHi folks! I got here because I was trying to build Fuchsia on my Mac and hit the failure originally worked around in https://issues.fuchsia.dev/issues/321109569 (the next CL reverts that workaround). That workaround no longer seems sufficient, but upstream did fix this properly.\n\nThis CL updates to a more recent version of freetype and removes a bunch of cruft (and encodes the procedure in the commit message, inspired by what I did in https://fuchsia-review.googlesource.com/c/third_party/acpica/+/829817 years ago).\n\nThe subsequent CLs clean up compiler and sanitizer workarounds.\n\nI realize this is a gigantic diff! Please consider following the procedure in the description for yourself to validate the result since I\u0027m no longer an employee. Your help is appreciated!",
       "revId": "10d7a980e053d54e9637f0e0a0623076d7d22e7d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3ad87809_780a8bc3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 30935
+      },
+      "writtenOn": "2025-02-05T19:19:35Z",
+      "side": 1,
+      "message": "Refreshing my memory a bit more, I\u0027m afraid running this through CQ probably requires an integration CL, see https://fuchsia-review.googlesource.com/c/third_party/acpica/+/829817/comments/2da5c581_a8be99ed.\n\nThe simplest way is probably to use `fx make-integration-patch` (which is in v/g since https://fuchsia-review.googlesource.com/c/fuchsia/+/538985).",
+      "parentUuid": "9aaae0eb_11986359",
+      "revId": "10d7a980e053d54e9637f0e0a0623076d7d22e7d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

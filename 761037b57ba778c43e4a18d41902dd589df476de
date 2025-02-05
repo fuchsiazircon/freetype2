@@ -52,6 +52,24 @@
       "parentUuid": "c13d9178_e5083d7f",
       "revId": "761037b57ba778c43e4a18d41902dd589df476de",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b9589464_63bbab8c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 30935
+      },
+      "writtenOn": "2025-02-05T20:11:52Z",
+      "side": 1,
+      "message": "Yes, thank you. As am I no longer an employee, my diffs require 2 LGTMs from employees. Could you please ask someone suitable to review the ones you\u0027re already approved?",
+      "parentUuid": "0d87b949_0ed1d09d",
+      "revId": "761037b57ba778c43e4a18d41902dd589df476de",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

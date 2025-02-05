@@ -52,6 +52,24 @@
       "parentUuid": "23982996_3a9f56ff",
       "revId": "ffecc1c3b5d2e9dc4a0e32c2c4d811fa90b549c6",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c6704fb_61883637",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 30935
+      },
+      "writtenOn": "2025-02-05T22:56:36Z",
+      "side": 1,
+      "message": "Absolutely fair. I realized that there are very few fuchsia-specific additions here, so I\u0027ve written a simple script and moved all the upstream code into `dist`. It should be very easy to replay my steps now.",
+      "parentUuid": "ac195ab2_906e13a9",
+      "revId": "ffecc1c3b5d2e9dc4a0e32c2c4d811fa90b549c6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

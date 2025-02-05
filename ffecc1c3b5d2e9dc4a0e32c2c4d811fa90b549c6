@@ -106,6 +106,24 @@
       "parentUuid": "a1558024_470c56bf",
       "revId": "ffecc1c3b5d2e9dc4a0e32c2c4d811fa90b549c6",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "70b3cbc1_8b7c088b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37003
+      },
+      "writtenOn": "2025-02-05T23:39:08Z",
+      "side": 1,
+      "message": "\u003e It won\u0027t work. Notice that chromium doesn\u0027t have a BUILD.gn in there.\n\nI am aware. I don\u0027t think anyone will be unifying chromium\u0027s and fuchsia\u0027s builds of freetype2 today. 😊  Now for what I plan to do.\n\nMy top level goal is to get you what you came here for.\n\nBut to get there, we\u0027ll need to figure out how to get 50,000+ lines of code reviewed, where some code is outright hostile to reviews. For example, https://fxrev.dev/c/third_party/freetype2/+/1189233 contains about 9,400 lines of inscrutable CRC32 coefficients. (When has accepting tens of kilobytes of CRC32 coefficients that are likely used to process what is effectively VM code ever backfired?)\n\nI think our best bet is to *reuse* reviews that have already happened in some repo, and the vanilla mirror of freetype2 is a good candidate. So if I can rebase the train of commits `VER-2.10.4..HEAD` from there, then we might be in business.\n\nThere is a separate issue of \"we should probably have an auto-roller to side step this in the future\", which can handle  later.",
+      "parentUuid": "d0f09968_92e37052",
+      "revId": "ffecc1c3b5d2e9dc4a0e32c2c4d811fa90b549c6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

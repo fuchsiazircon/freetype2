@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4a287c64_b3b17a76",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37003
+      },
+      "writtenOn": "2025-02-08T01:17:19Z",
+      "side": 1,
+      "message": "Note, `sdk-core-linux-flutter` has been sad since Jan 21, failing similarly how it fails here.\n\nSee also my notes about the intended review approach at: https://fxrev.dev/c/third_party/freetype2/+/1189233/comments/645d3f07_4178e5b1",
+      "revId": "23437818bafc64debc36e714a9fb11084821bf9a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}

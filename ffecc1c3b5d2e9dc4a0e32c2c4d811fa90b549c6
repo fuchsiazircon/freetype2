@@ -196,6 +196,24 @@
       "parentUuid": "22ed44f2_614e1cf2",
       "revId": "ffecc1c3b5d2e9dc4a0e32c2c4d811fa90b549c6",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "83b2d862_8b9791a7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37003
+      },
+      "writtenOn": "2025-02-08T02:13:05Z",
+      "side": 1,
+      "message": "\u003e [...] I suspect a roller that applies this kind of manual patching isn\u0027t going to fly because it\u0027ll be the only one of its kind.\n\nI am leaving the correct (re)structuring of the repo as a separate exercise to the Infra folks who offered to help with the roller. Submodules are supposed to stop being a thing, so I\u0027m happy to outsource finding the best way to roll this to Infra.\n\nIn the meantime, I think that https://fxrev.dev/c/third_party/freetype2/+/1202006 has the potential to get you where you want to go, in a way that\u0027s economical for everyone.",
+      "parentUuid": "1c3ddb59_56092d07",
+      "revId": "ffecc1c3b5d2e9dc4a0e32c2c4d811fa90b549c6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

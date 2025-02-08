@@ -160,6 +160,24 @@
       "parentUuid": "9daebc67_90754e21",
       "revId": "ffecc1c3b5d2e9dc4a0e32c2c4d811fa90b549c6",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "22ed44f2_614e1cf2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37003
+      },
+      "writtenOn": "2025-02-08T01:14:10Z",
+      "side": 1,
+      "message": "Hi all. I wanted to give you an end-of-week update, since a few pair of eyes are tracking the discussion here.\n\ntl;dr: a moral equivalent of this change is ready for review at https://fxrev.dev/c/third_party/freetype2/+/1202006.\n\nIf you want details, read on.\n\nAs noted above, the main challenge in this review is to ensure that whoever does a +2 can claim reasonable confidence in the 50k+ LoC that are submitted for addition. This is *not* easy to do by inspection alone. I would argue that it is intractable to a human.\n\nI still want this change to happen, among other reasons out of respect for the external contribution made here. I followed through by making an equivalent change with some differences that are important to how we (at Google) view code reuse, which makes the change easier to verify.\n\nDifferences from this particular change:\n\n- The changes are sourced from an *internal* mirror which tracks the freetype2 origin. Its existence implies that a certain level of due diligence on that code has already happened.  This is a key simplification.\n- The applied changes are commits that bring Fuchsia\u0027s freetype2 on par with the chromium\u0027s mirror of freetype2.\n- I recorded the procedure that was used to rebase the former on top of the latter in case it needs to be replayed and corroborated.\n- I requested a roller which will continue tracking this code automatically, allowing us to avoid long-lived local patches, and keep with the times.\n\nThis approach reduces the review challenge from a practically intractable one (\"verify that 50k+ lines of code are good to go\"), to an algebraic exercise of following a finite set of transformations of a trusted source code repo, obtained from a trusted source.\n\nThis makes human review of this particular patch tractable. That said, the reviewer on that other change asked to tackle it next week, which I think is more than fair given the commit is still hefty. \n\nHowever, reviewing *that* change should be way less taxing than what reviewing this one would have been, given the remarks above.\n\nWith all this, I think we have a reasonable way forward and wish you a weekend well spent.\n\n\n----\n\nUnrelated answer to the below (formatting edits mine, rest verbatim):\n\n\u003e Sure, if you want to take that approach - fine by me. Note that:\n\u003e \n\u003e * This repo doesn\u0027t have any of the upstream\u0027s git history.\n\nNot sure what is meant by \"This repo doesn\u0027t have any of the upstream\u0027s git history.\"  In case it matters, the history of https://fuchsia.googlesource.com/third_party/freetype2 goes back 24+ years, starting with https://fuchsia.googlesource.com/third_party/freetype2/+/d2b1f357049f6b5e6766af9f3dfa134d2527feec from Dec 16, 1999, with description \"Initial revision\".\n\n\n\u003e * This import was done from a release tarball, not git.\n\nNoted. I hope that the earlier paragraphs explain why we likely want to apply changes from an internal git repo rather than from a release tarball.\n\n\u003e Let me know if I can help!\n\nThank you!  I appreciate you starting this update.",
+      "parentUuid": "092f453b_c037f484",
+      "revId": "ffecc1c3b5d2e9dc4a0e32c2c4d811fa90b549c6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

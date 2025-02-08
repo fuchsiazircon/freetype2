@@ -178,6 +178,24 @@
       "parentUuid": "092f453b_c037f484",
       "revId": "ffecc1c3b5d2e9dc4a0e32c2c4d811fa90b549c6",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c3ddb59_56092d07",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 30935
+      },
+      "writtenOn": "2025-02-08T01:26:15Z",
+      "side": 1,
+      "message": "Thanks for for pushing this forward. I want to sprinkle a word of caution: I suspect a roller that applies this kind of manual patching isn\u0027t going to fly because it\u0027ll be the only one of its kind.\n\nI mentioned in an earlier comment, but I\u0027ll repeat it here: the usual way to do this is to track upstream _directly_ in a mirror (this is what I meant by upstream\u0027s git history) and to hold the Fuchsia-specific stuff in the main repo.\n\nThis is how it is done for e.g. boringssl. The fuchsia specific stuff is in [//third_party/boringssl](https://cs.opensource.google/fuchsia/fuchsia/+/main:third_party/boringssl/BUILD.gn;bpv\u003d1) and the upstream stuff is mounted at [//third_party/boringss/src](https://cs.opensource.google/fuchsia/fuchsia/+/main:third_party/boringssl/src/;bpv\u003d1). Note that these are different repos!\n\nSo that\u0027s the typical way you\u0027d do this, and then the roller is very simple: it is just bumping the src submodule.\n\nAgain, I really appreciate your support here - just trying to be helpful.",
+      "parentUuid": "22ed44f2_614e1cf2",
+      "revId": "ffecc1c3b5d2e9dc4a0e32c2c4d811fa90b549c6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

@@ -1,6 +1,40 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "929231b5_3a90ec5e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 37018
+      },
+      "writtenOn": "2025-02-10T08:35:26Z",
+      "side": 1,
+      "message": "nit: Mention \"Chromium ToT\" because this is not the upstream ToT at all.",
+      "revId": "23437818bafc64debc36e714a9fb11084821bf9a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "819aeec1_fd561f0d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 37018
+      },
+      "writtenOn": "2025-02-10T08:35:26Z",
+      "side": 1,
+      "message": "nit: mention the Chromium commit ToT as well (which seems to be b1f47850878d232eea372ab167e760ccac4c4e32",
+      "revId": "23437818bafc64debc36e714a9fb11084821bf9a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "4a287c64_b3b17a76",
@@ -14,6 +48,23 @@
       "writtenOn": "2025-02-08T01:17:19Z",
       "side": 1,
       "message": "Note, `sdk-core-linux-flutter` has been sad since Jan 21, failing similarly how it fails here.\n\nSee also my notes about the intended review approach at: https://fxrev.dev/c/third_party/freetype2/+/1189233/comments/645d3f07_4178e5b1",
+      "revId": "23437818bafc64debc36e714a9fb11084821bf9a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a730c1bb_b58ad6cf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37018
+      },
+      "writtenOn": "2025-02-10T08:35:26Z",
+      "side": 1,
+      "message": "Thanks Filip",
       "revId": "23437818bafc64debc36e714a9fb11084821bf9a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }

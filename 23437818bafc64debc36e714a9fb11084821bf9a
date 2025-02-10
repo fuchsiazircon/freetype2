@@ -36,6 +36,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "915961d1_3c8c59e4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 37018
+      },
+      "writtenOn": "2025-02-10T15:59:50Z",
+      "side": 1,
+      "message": "Oh, thanks for the clarification. I remind a time (long ago when I was working on Chromium) when this wasn\u0027t the case. Good to know this is cleared up.",
+      "parentUuid": "3b7927f1_da75d113",
+      "revId": "23437818bafc64debc36e714a9fb11084821bf9a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "819aeec1_fd561f0d",

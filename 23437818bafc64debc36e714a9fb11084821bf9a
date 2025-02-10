@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3b7927f1_da75d113",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 29441
+      },
+      "writtenOn": "2025-02-10T15:18:06Z",
+      "side": 1,
+      "message": "FreeType commit b1f478508 is both upstream ToT and the latest Chromium DEP at the moment. So long as there aren\u0027t any obvious bugs upstream, Chromium\u0027s FreeType is usually at most a day or so behind ToT, and the main branch is a straight git repo mirror (if we need cherry-picks those are done on `chromium/branch-heads/` refs).",
+      "parentUuid": "929231b5_3a90ec5e",
+      "revId": "23437818bafc64debc36e714a9fb11084821bf9a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "819aeec1_fd561f0d",
         "filename": "/COMMIT_MSG",
         "patchSetId": 2
@@ -65,6 +83,23 @@
       "writtenOn": "2025-02-10T08:35:26Z",
       "side": 1,
       "message": "Thanks Filip",
+      "revId": "23437818bafc64debc36e714a9fb11084821bf9a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a79a7cc1_bfc6d472",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29441
+      },
+      "writtenOn": "2025-02-10T15:18:06Z",
+      "side": 1,
+      "message": "Not sure how I ended up as \"Author\" on this commit?",
       "revId": "23437818bafc64debc36e714a9fb11084821bf9a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }

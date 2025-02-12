@@ -52,6 +52,24 @@
       "parentUuid": "ee698724_0875751b",
       "revId": "7029a11c485f8ea3bd01a833bd0562082165015f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9118759f_59fba353",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 30935
+      },
+      "writtenOn": "2025-02-12T14:23:56Z",
+      "side": 1,
+      "message": "Comment got cut off. Let me know if there\u0027s anything I can help with.",
+      "parentUuid": "25dc3751_4b2880f5",
+      "revId": "7029a11c485f8ea3bd01a833bd0562082165015f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

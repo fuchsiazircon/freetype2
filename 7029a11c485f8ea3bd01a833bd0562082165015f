@@ -16,6 +16,24 @@
       "message": "This is merged. tamird@, I think you can proceed with the other smaller changes. These should be less contentious.",
       "revId": "7029a11c485f8ea3bd01a833bd0562082165015f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ee698724_0875751b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 30935
+      },
+      "writtenOn": "2025-02-12T00:41:00Z",
+      "side": 1,
+      "message": "Thanks! Those changes are ready to go. Could you create integration patches for them, and then merge if they look OK?",
+      "parentUuid": "f823ba33_04381e62",
+      "revId": "7029a11c485f8ea3bd01a833bd0562082165015f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

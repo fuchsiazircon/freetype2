@@ -142,6 +142,24 @@
       "parentUuid": "a46b5e61_ce7d4e82",
       "revId": "7029a11c485f8ea3bd01a833bd0562082165015f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e5468820_90c2001d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37003
+      },
+      "writtenOn": "2025-02-13T18:20:46Z",
+      "side": 1,
+      "message": "Roll merged.",
+      "parentUuid": "46e1aa94_0f705f84",
+      "revId": "7029a11c485f8ea3bd01a833bd0562082165015f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

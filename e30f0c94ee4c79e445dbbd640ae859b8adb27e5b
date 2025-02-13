@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0fbf5197_cb6e3eb6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37003
+      },
+      "writtenOn": "2025-02-13T18:18:06Z",
+      "side": 1,
+      "message": "All the related changes have been rolled. Enjoy your all new freetype2, folks!",
+      "revId": "e30f0c94ee4c79e445dbbd640ae859b8adb27e5b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
